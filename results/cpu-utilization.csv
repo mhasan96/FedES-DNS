@@ -1,0 +1,7 @@
+estimators,neurons,communication_rounds,cpu_utilization_percent
+100,100,50,4.25
+200,200,50,5.15
+100,100,60,3.15
+200,200,60,3.45
+100,100,100,4.23
+200,200,100,4.1

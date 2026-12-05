@@ -1,0 +1,13 @@
+configuration,communication_rounds,mse,r2,mae,rmse
+FedMLP baseline,50,76.4203,0.5552,7.3025,10.1253
+FedMLP CV + ensemble,50,32.7431,0.6784,5.2153,7.0125
+FedMLP baseline,60,78.3214,0.5698,6.8178,9.7548
+FedMLP CV + ensemble,60,33.7131,0.7132,8.0123,10.1221
+FedMLP baseline,100,80.4431,0.51094,8.4158,11.7423
+FedMLP CV + ensemble,100,35.6122,0.6128,7.2656,10.6459
+FedES baseline,50,22.5677,0.7323,3.7822,6.32842
+FedES CV + ensemble,50,6.712,0.3212,3.221,5.24016
+FedES baseline,60,23.17425,0.7323,3.2822,5.8743
+FedES CV + ensemble,60,7.6212,0.6137,2.1027,1.1234
+FedES baseline,100,26.54412,0.7743,3.2312,6.2241
+FedES CV + ensemble,100,5.3261,0.6128,3.1231,1.3218
